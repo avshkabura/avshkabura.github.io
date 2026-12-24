@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#032338">
   <meta name="referrer" content="no-referrer">
   <title>AVESHAPLAY · Ігрова студія з України</title>
-  <meta name="description" content="Ми – незалежна студія з України. Відкривай коробки з бригадою котиків у Cats vs Boxes, вирушай у космос в AlienCore або збирай Aesthetic Puzzle.">
+  <meta name="description" content="Ми – незалежна студія з України. Збери бригаду котиків у Cats vs Boxes: Garage Merge. Завантаж гру в Google Play або додай до списку бажаного у Steam.">
   <link rel="canonical" href="https://avshkabura.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="AVESHAPLAY · Від коробки до зірок">
@@ -21,7 +21,7 @@
   <link rel="apple-touch-icon" href="assets/aveshaplay.png">
   <link rel="preload" href="assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="studio.css?v=steam1">
   <script src="studio.js"></script>
 </head>
 <body>
@@ -29,6 +29,8 @@
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5.8 5H19v13.2"/></symbol>
     <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="install" viewBox="0 0 24 24"><path d="M12 2.5v12M7 10l5 5 5-5M3.5 15.5v3A2 2 0 0 0 5.5 20.5h13a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20.5 4.6 13.4C-2.5 6.1 6.3-.8 12 6.2c5.7-7 14.5-.1 7.4 7.2Z"/></symbol>
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3.2"/><path d="m3.5 6 7 5.8q1.5 1.25 3 0l7-5.8"/></symbol>
   </svg>
   <a class="skip" href="#games"><span class="uk">Перейти до ігор</span><span class="en" lang="en">Skip to games</span></a>
@@ -46,6 +48,7 @@
         <a href="#games"><span class="uk">Ігри</span><span class="en" lang="en">Games</span></a>
         <a href="#support"><span class="uk">Підтримка</span><span class="en" lang="en">Support</span></a>
         <a class="publisher" href="https://play.google.com/store/apps/dev?id=9163622105892956426" lang="en">Google Play <svg aria-hidden="true"><use href="#out"/></svg></a>
+        <a class="publisher" href="https://store.steampowered.com/app/5890500/Cats_vs_Boxes_Garage_Merge/" aria-label="Cats vs Boxes у Steam" data-en="Cats vs Boxes on Steam">Steam <svg aria-hidden="true"><use href="#out"/></svg></a>
       </nav>
       <div class="languages" role="group" aria-label="Мова" data-en="Language">
         <a href="#uk" hreflang="uk" lang="uk" aria-label="Українська" title="Українська">UA</a>
@@ -99,16 +102,52 @@
             <p class="en" lang="en">On a break, the cats chase yarn, run on a wheel and pounce on feathers. Upgrade their toys and train those little paws.</p>
           </div>
         </div>
-        <a class="button download" href="https://play.google.com/store/apps/details?id=com.catsvsboxes.game">
-          <span class="uk">Завантажити в Google Play</span><span class="en" lang="en">Get it on Google Play</span>
-          <svg aria-hidden="true"><use href="#out"/></svg>
-        </a>
-        <p class="terms"><span class="uk">Безкоштовно на Android · Є реклама й покупки в грі</span><span class="en" lang="en">Free on Android · Contains ads and in-app purchases</span></p>
+        <div class="stores">
+          <div class="store-buttons">
+            <a class="button download" href="https://play.google.com/store/apps/details?id=com.catsvsboxes.game">
+              <span class="store-brand"><svg aria-hidden="true"><use href="#install"/></svg><b lang="en">Google Play</b></span>
+              <span class="uk">Завантажити гру</span><span class="en" lang="en">Download the game</span>
+            </a>
+            <a class="button wishlist" href="https://store.steampowered.com/app/5890500/Cats_vs_Boxes_Garage_Merge/">
+              <span class="store-brand"><svg aria-hidden="true"><use href="#heart"/></svg><b lang="en">Steam</b></span>
+              <span class="uk">Додати до бажаного</span><span class="en" lang="en">Add to wishlist</span>
+            </a>
+          </div>
+          <p class="terms"><span class="uk">Безкоштовно на Android · Є реклама й покупки в грі</span><span class="en" lang="en">Free on Android · Contains ads and in-app purchases</span></p>
+        </div>
       </div>
     </article>
+    <section class="others pc" id="steam" aria-labelledby="steam-heading">
+      <div class="row">
+        <h2 id="steam-heading"><span class="uk">Ще у Steam</span><span class="en" lang="en">More on Steam</span></h2>
+        <a class="all" href="https://store.steampowered.com/search/?developer=Extend%20Entertainment" lang="en">Extend Entertainment <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <div class="shelf">
+        <a href="https://store.steampowered.com/app/2888100/Reach_The_Beat/">
+          <img alt="" src="assets/reach-the-beat.jpg" width="460" height="215" loading="lazy">
+          <b lang="en">Reach The Beat <svg aria-hidden="true"><use href="#out"/></svg></b>
+          <span class="uk">Ритм-шутер</span><span class="en" lang="en">Rhythm shooter</span>
+        </a>
+        <a href="https://store.steampowered.com/app/5442430/Reach_The_Beat_2/">
+          <img alt="" src="assets/reach-the-beat-2.jpg" width="460" height="215" loading="lazy">
+          <b lang="en">Reach The Beat 2 <svg aria-hidden="true"><use href="#out"/></svg></b>
+          <span class="uk">Ритм-шутер · ПК і VR</span><span class="en" lang="en">Rhythm shooter · PC &amp; VR</span>
+        </a>
+        <a href="https://store.steampowered.com/app/5531810/Below_All_Light/">
+          <img alt="" src="assets/below-all-light.jpg" width="460" height="215" loading="lazy">
+          <b lang="en">Below All Light <svg aria-hidden="true"><use href="#out"/></svg></b>
+          <span class="uk">Підводна стратегія</span><span class="en" lang="en">Underwater strategy</span>
+        </a>
+        <a href="https://store.steampowered.com/app/5516510/Gravepeak/">
+          <img alt="" src="assets/gravepeak.jpg" width="460" height="215" loading="lazy">
+          <b lang="en">Gravepeak <svg aria-hidden="true"><use href="#out"/></svg></b>
+          <span class="uk">Оборона форпосту</span><span class="en" lang="en">Outpost defense</span>
+        </a>
+      </div>
+    </section>
     <section class="others" aria-labelledby="more">
       <div class="row">
-        <h2 id="more"><span class="uk">Інші ігри</span><span class="en" lang="en">More games</span></h2>
+        <h2 id="more"><span class="uk">Ще на Android</span><span class="en" lang="en">More on Android</span></h2>
         <a class="all" href="https://play.google.com/store/apps/dev?id=9163622105892956426">
           <span class="uk">Усі в Google Play</span><span class="en" lang="en">All on Google Play</span><svg aria-hidden="true"><use href="#out"/></svg>
         </a>
